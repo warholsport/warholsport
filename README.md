@@ -4,6 +4,8 @@
 
 # David Paredes
 
+![David Paredes — Educació, tecnologia i cultura maker](assets/profile-banner.svg)
+
 **Mestre d'Educació Física · Assessor tècnic docent · Mentor digital 4.0**
 
 > Educació, tecnologia i cultura maker al servei de l'aprenentatge
@@ -24,6 +26,17 @@ La meva trajectòria com a mentor digital del Departament d'Educació de la Gene
 Actualment treballo com a assessor tècnic docent i mentor digital 4.0 al CRP del Tarragonès, en el marc del programa **Código Escuela 4.0**. Acompanyo els centres educatius en la incorporació del pensament computacional, la programació, la robòtica i la fabricació digital, mitjançant l'assessorament, la formació, la codocència i la creació de recursos didàctics.
 
 M'interessa connectar la tecnologia amb les necessitats reals de l'aula i promoure l'aprenentatge competencial, la inclusió i el treball col·laboratiu entre centres.
+
+## Trajectòria professional
+
+**Més de 15 anys d'experiència docent** · **Més de 10 anys de coordinació digital** · **Mentor digital des del gener de 2022** · **Màster en Tecnologia Educativa (URV, 2025)**
+
+- Mestre d'Educació Física: docència i disseny de propostes d'aprenentatge.
+- Coordinador digital de centre: dinamització i integració de la tecnologia educativa.
+- Formador de CRP: formació en tecnologia educativa per millorar la competència digital del professorat i de l'alumnat.
+- Gener de 2022: incorporació al programa de mentoria digital de la Generalitat de Catalunya.
+- Mentoria 4.0: assessorament tècnic docent al CRP del Tarragonès en pensament computacional, robòtica i fabricació digital.
+- 2025: finalització del màster en Tecnologia Educativa a la URV, amb un TFM vinculat a ExploraLaTorre.
 
 ## Àmbits de treball
 
@@ -60,21 +73,49 @@ Robòtica educativa · Pensament computacional · Fabricació digital i cultura 
 ![Gemini](https://img.shields.io/badge/Gemini-656CD6?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 
+## Formació i assessorament al professorat
+
+La meva tasca com a formador i mentor combina la formació del professorat amb l'acompanyament als centres i la transferència a l'aula.
+
+| Àmbit | Actuacions |
+| --- | --- |
+| Competència digital docent i de l'alumnat | Formació en tecnologia educativa i disseny de propostes didàctiques. |
+| Robòtica i programació | Tallers de pensament computacional, robòtica educativa i programació per blocs. |
+| Fabricació digital | Formació i suport en impressió 3D, tall làser i plòter de tall. |
+| Estratègia digital de centre | Assessorament, diagnosi i planificació de la integració digital. |
+| Codocència i recursos | Disseny de materials i acompanyament en la seva aplicació a l'aula. |
+| Intel·ligència artificial | Exploració de les aplicacions educatives i ús responsable. |
+
+## Equipament maker i robòtica
+
+Experiència de treball, assessorament i formació amb equipament de centres educatius:
+
+- **Impressió 3D:** Bambu Lab · Sovol.
+- **Tall i gravat làser:** FLUX · xTool.
+- **Plòter de tall:** Cricut · Silhouette.
+- **Robòtica educativa i plaques:** LEGO SPIKE · Bee-Bot · Blue-Bot · Tale-Bot · Codey Rocky · mBot2 · micro:bit · Makey Makey.
+
 ## Projectes destacats
 
 ### EDU-MAKER-DESIGN
 
 Plataforma de recursos i orientacions per facilitar la incorporació de la cultura maker als centres: disseny 2D i 3D, impressió 3D, tall làser, plòter de tall, protocols i organització de l'espai maker.
 
-[GitHub](https://github.com/warholsport/edu-maker-design) · [Instagram](https://www.instagram.com/edumaker38/)
+**La meva aportació:** autoria, disseny i manteniment de la plataforma, selecció de recursos i elaboració d'orientacions per al professorat.
+
+[Visita el web](https://edu-maker-design.vercel.app/) · [GitHub](https://github.com/warholsport/edu-maker-design) · [Instagram](https://www.instagram.com/edumaker38/)
 
 ### ExploraLaTorre
 
 Projecte educatiu intercentres de Torredembarra que connecta el patrimoni local, la tecnologia i l'aprenentatge competencial. Finalista dels premis mSchools 2025 i distingit amb una menció especial. També ha estat el centre del meu treball de fi de màster a la URV.
 
+**La meva aportació:** participació en el desenvolupament del projecte intercentres i investigació educativa en el marc del treball de fi de màster.
+
 [Web](https://ja.cat/exploralatorre) · [Instagram](https://www.instagram.com/exploralatorre/)
 
 ### Dance Revolution EF
+
+<a href="https://dancerevolutiontgn.cat"><img src="https://raw.githubusercontent.com/antonnin/dance-revolution-tgn/main/fotos/logo_dance_revolution_scratch.png" alt="Dance Revolution EF" width="180"></a>
 
 Projecte col·laboratiu que integra el moviment, l'expressió corporal i la programació a les sessions d'Educació Física mitjançant Scratch i Makey Makey. La iniciativa de digitalitzar i adaptar aquesta experiència a l'aula va sorgir principalment de mi, a partir de la proposta original de Vicenç Rodríguez Jiménez-Bravo.
 
@@ -96,11 +137,23 @@ Recursos i propostes educatives que comparteixo a GitHub.
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
+## Reconeixements i investigació educativa
+
+- **Premis mSchools 2025: projecte ExploraLaTorre, finalista i reconegut amb una menció especial.**
+- Treball de fi de màster (URV, 2025): investigació educativa basada en el disseny (DBR), vinculada a ExploraLaTorre, el patrimoni local, la tecnologia educativa i l'ODS 11 (ciutats i comunitats sostenibles).
+
+M'interessa el disseny, l'avaluació i la millora de recursos educatius, així com la col·laboració entre centres.
+
 ## Formació acadèmica
 
 - [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Mestre, especialista en Educació Física.
 - Tècnic superior en Animació d'Activitats Físiques i Esportives (TAFAD).
+
+## Mirada pedagògica
+
+Entenc la tecnologia com un mitjà per millorar els processos d'ensenyament i aprenentatge, no com una finalitat en si mateixa. La innovació educativa ha de partir de les necessitats reals de l'aula, afavorir la inclusió, desenvolupar les competències de l'alumnat i facilitar la col·laboració entre docents i centres.
+
 
 *Compartir recursos, connectar centres i transformar idees en experiències d'aprenentatge.*
 
@@ -132,6 +185,17 @@ Mi trayectoria como mentor digital del Departamento de Educación de la Generali
 Actualmente trabajo como asesor técnico docente y mentor digital 4.0 en el CRP del Tarragonès, en el marco del programa **Código Escuela 4.0**. Acompaño a los centros educativos en la incorporación del pensamiento computacional, la programación, la robótica y la fabricación digital mediante el asesoramiento, la formación, la codocencia y la creación de recursos didácticos.
 
 Me interesa conectar la tecnología con las necesidades reales del aula y promover el aprendizaje competencial, la inclusión y el trabajo colaborativo entre centros.
+
+## Trayectoria profesional
+
+**Más de 15 años de experiencia docente** · **Más de 10 años de coordinación digital** · **Mentor digital desde enero de 2022** · **Máster en Tecnología Educativa (URV, 2025)**
+
+- Maestro de Educación Física: docencia y diseño de propuestas de aprendizaje.
+- Coordinador digital de centro: dinamización e integración de la tecnología educativa.
+- Formador de CRP: formación en tecnología educativa para mejorar la competencia digital del profesorado y del alumnado.
+- Enero de 2022: incorporación al programa de mentoría digital de la Generalitat de Catalunya.
+- Mentoría 4.0: asesoramiento técnico docente en el CRP del Tarragonès en pensamiento computacional, robótica y fabricación digital.
+- 2025: finalización del máster en Tecnología Educativa en la URV, con un TFM vinculado a ExploraLaTorre.
 
 ## Ámbitos de trabajo
 
@@ -168,21 +232,49 @@ Robótica educativa · Pensamiento computacional · Fabricación digital y cultu
 ![Gemini](https://img.shields.io/badge/Gemini-656CD6?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 
+## Formación y asesoramiento al profesorado
+
+Mi labor como formador y mentor combina la formación del profesorado con el acompañamiento a los centros y la transferencia al aula.
+
+| Ámbito | Actuaciones |
+| --- | --- |
+| Competencia digital docente y del alumnado | Formación en tecnología educativa y diseño de propuestas didácticas. |
+| Robótica y programación | Talleres de pensamiento computacional, robótica educativa y programación por bloques. |
+| Fabricación digital | Formación y apoyo en impresión 3D, corte láser y plóter de corte. |
+| Estrategia digital de centro | Asesoramiento, diagnóstico y planificación de la integración digital. |
+| Codocencia y recursos | Diseño de materiales y acompañamiento en su aplicación en el aula. |
+| Inteligencia artificial | Exploración de las aplicaciones educativas y uso responsable. |
+
+## Equipamiento maker y robótica
+
+Experiencia de trabajo, asesoramiento y formación con equipamiento de centros educativos:
+
+- **Impresión 3D:** Bambu Lab · Sovol.
+- **Corte y grabado láser:** FLUX · xTool.
+- **Plóter de corte:** Cricut · Silhouette.
+- **Robótica educativa y placas:** LEGO SPIKE · Bee-Bot · Blue-Bot · Tale-Bot · Codey Rocky · mBot2 · micro:bit · Makey Makey.
+
 ## Proyectos destacados
 
 ### EDU-MAKER-DESIGN
 
 Plataforma de recursos y orientaciones para facilitar la incorporación de la cultura maker en los centros: diseño 2D y 3D, impresión 3D, corte láser, plóter de corte, protocolos y organización del espacio maker.
 
-[GitHub](https://github.com/warholsport/edu-maker-design) · [Instagram](https://www.instagram.com/edumaker38/)
+**Mi aportación:** autoría, diseño y mantenimiento de la plataforma, selección de recursos y elaboración de orientaciones para el profesorado.
+
+[Visita la web](https://edu-maker-design.vercel.app/) · [GitHub](https://github.com/warholsport/edu-maker-design) · [Instagram](https://www.instagram.com/edumaker38/)
 
 ### ExploraLaTorre
 
 Proyecto educativo intercentros de Torredembarra que conecta el patrimonio local, la tecnología y el aprendizaje competencial. Finalista de los premios mSchools 2025 y distinguido con una mención especial. También ha sido el eje de mi trabajo de fin de máster en la URV.
 
+**Mi aportación:** participación en el desarrollo del proyecto intercentros e investigación educativa en el marco del trabajo de fin de máster.
+
 [Web](https://ja.cat/exploralatorre) · [Instagram](https://www.instagram.com/exploralatorre/)
 
 ### Dance Revolution EF
+
+<a href="https://dancerevolutiontgn.cat"><img src="https://raw.githubusercontent.com/antonnin/dance-revolution-tgn/main/fotos/logo_dance_revolution_scratch.png" alt="Dance Revolution EF" width="180"></a>
 
 Proyecto colaborativo que integra el movimiento, la expresión corporal y la programación en las sesiones de Educación Física mediante Scratch y Makey Makey. La iniciativa de digitalizar y adaptar esta experiencia al aula surgió principalmente de mí, a partir de la propuesta original de Vicenç Rodríguez Jiménez-Bravo.
 
@@ -204,11 +296,23 @@ Recursos y propuestas educativas que comparto en GitHub.
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
+## Reconocimientos e investigación educativa
+
+- **Premios mSchools 2025: proyecto ExploraLaTorre, finalista y reconocido con una mención especial.**
+- Trabajo de fin de máster (URV, 2025): investigación educativa basada en el diseño (DBR), vinculada a ExploraLaTorre, el patrimonio local, la tecnología educativa y el ODS 11 (ciudades y comunidades sostenibles).
+
+Me interesa el diseño, la evaluación y la mejora de recursos educativos, así como la colaboración entre centros.
+
 ## Formación académica
 
 - [Máster interuniversitario en Tecnología Educativa: E-learning y Gestión del Conocimiento](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Maestro, especialista en Educación Física.
 - Técnico superior en Animación de Actividades Físicas y Deportivas (TAFAD).
+
+## Mirada pedagógica
+
+Entiendo la tecnología como un medio para mejorar los procesos de enseñanza y aprendizaje, no como una finalidad en sí misma. La innovación educativa debe partir de las necesidades reales del aula, favorecer la inclusión, desarrollar las competencias del alumnado y facilitar la colaboración entre docentes y centros.
+
 
 *Compartir recursos, conectar centros y transformar ideas en experiencias de aprendizaje.*
 
@@ -240,6 +344,17 @@ My work as a digital mentor for the Government of Catalonia's Department of Educ
 I currently work as an educational technology advisor and digital mentor 4.0 at the Tarragonès Teacher Resource Centre (CRP), within the **Código Escuela 4.0** programme. I support schools in integrating computational thinking, programming, robotics and digital fabrication through advisory work, professional development, co-teaching and the creation of teaching resources.
 
 I am interested in connecting technology with real classroom needs and promoting competency-based learning, inclusion and collaboration across schools.
+
+## Professional experience
+
+**15+ years of teaching experience** · **10+ years of digital coordination** · **Digital mentor since January 2022** · **Master's in Educational Technology (URV, 2025)**
+
+- Physical Education teacher: teaching and designing learning activities.
+- School digital coordinator: supporting and integrating educational technology.
+- Teacher Resource Centre trainer: educational technology training to improve teachers' and students' digital competence.
+- January 2022: joined the Government of Catalonia's digital mentoring programme.
+- 4.0 Mentoring: educational technology advisory work at the Tarragonès Teacher Resource Centre, focusing on computational thinking, robotics and digital fabrication.
+- 2025: completed the Master's in Educational Technology at URV, with a dissertation linked to ExploraLaTorre.
 
 ## Areas of work
 
@@ -276,21 +391,49 @@ Educational robotics · Computational thinking · Digital fabrication and maker 
 ![Gemini](https://img.shields.io/badge/Gemini-656CD6?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 
+## Teacher training and educational support
+
+My work as a trainer and mentor combines teachers' professional development with school support and classroom implementation.
+
+| Area | Activities |
+| --- | --- |
+| Teachers' and students' digital competence | Educational technology training and design of learning activities. |
+| Robotics and programming | Workshops on computational thinking, educational robotics and block-based coding. |
+| Digital fabrication | Training and support in 3D printing, laser cutting and cutting plotters. |
+| School digital strategy | Advisory support, needs assessment and digital integration planning. |
+| Co-teaching and resources | Design of teaching materials and support for classroom implementation. |
+| Artificial intelligence | Exploration of educational applications and responsible use. |
+
+## Maker equipment and robotics
+
+Experience working with, advising on and providing training in school equipment:
+
+- **3D printing:** Bambu Lab · Sovol.
+- **Laser cutting and engraving:** FLUX · xTool.
+- **Cutting plotters:** Cricut · Silhouette.
+- **Educational robotics and boards:** LEGO SPIKE · Bee-Bot · Blue-Bot · Tale-Bot · Codey Rocky · mBot2 · micro:bit · Makey Makey.
+
 ## Featured projects
 
 ### EDU-MAKER-DESIGN
 
 A platform of resources and guidance to help schools introduce maker culture: 2D and 3D design, 3D printing, laser cutting, cutting plotters, protocols and makerspace organisation.
 
-[GitHub](https://github.com/warholsport/edu-maker-design) · [Instagram](https://www.instagram.com/edumaker38/)
+**My contribution:** authorship, design and maintenance of the platform, selection of resources and development of guidance for teachers.
+
+[Visit the website](https://edu-maker-design.vercel.app/) · [GitHub](https://github.com/warholsport/edu-maker-design) · [Instagram](https://www.instagram.com/edumaker38/)
 
 ### ExploraLaTorre
 
 A collaborative educational project in Torredembarra connecting local heritage, technology and competency-based learning. A finalist at the 2025 mSchools awards, where it received a special mention. It was also the focus of my master's dissertation at URV.
 
+**My contribution:** participation in the development of the inter-school project and educational research as part of my master's dissertation.
+
 [Web](https://ja.cat/exploralatorre) · [Instagram](https://www.instagram.com/exploralatorre/)
 
 ### Dance Revolution EF
+
+<a href="https://dancerevolutiontgn.cat"><img src="https://raw.githubusercontent.com/antonnin/dance-revolution-tgn/main/fotos/logo_dance_revolution_scratch.png" alt="Dance Revolution EF" width="180"></a>
 
 A collaborative project integrating movement, expressive movement and programming into Physical Education lessons through Scratch and Makey Makey. I was the main initiator of the idea to digitise and adapt this experience for classroom use, building on the original proposal by Vicenç Rodríguez Jiménez-Bravo.
 
@@ -298,7 +441,14 @@ I contributed to the project concept and educational design, programming the Scr
 
 [Web](https://dancerevolutiontgn.cat) · [GitHub](https://github.com/antonnin/dance-revolution-tgn)
 
-### Educational robotics · DPC
+### Awards and educational research
+
+- **2025 mSchools awards: ExploraLaTorre, finalist and recipient of a special mention.**
+- Master's dissertation (URV, 2025): design-based research (DBR) connected with ExploraLaTorre, local heritage, educational technology and SDG 11 (sustainable cities and communities).
+
+I am interested in designing, evaluating and improving educational resources, as well as collaboration between schools.
+
+## Educational robotics · DPC
 
 My website of resources, learning activities and support materials for teachers and school digital coordinators. It covers unplugged computational thinking, guidance on organising robotics equipment, programming resources, teacher training and learning activities for early childhood, primary and secondary education.
 
@@ -317,5 +467,10 @@ Educational resources and projects I share on GitHub.
 - [Interuniversity Master's Degree in Educational Technology: E-learning and Knowledge Management](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Teaching qualification specialising in Physical Education.
 - Advanced vocational qualification in Physical and Sports Activities (TAFAD).
+
+## Educational philosophy
+
+I see technology as a means of improving teaching and learning, rather than an end in itself. Educational innovation should respond to real classroom needs, promote inclusion, develop students' competences and facilitate collaboration between teachers and schools.
+
 
 *Sharing resources, connecting schools and turning ideas into learning experiences.*
