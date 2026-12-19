@@ -310,7 +310,7 @@ Recursos y propuestas educativas que comparto en GitHub.
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
-## Reconocimientos e investigación educativa
+## Reconocimientos 
 
 - **2013 — VII Premio Espiral Edublogs (ámbito estatal):** finalista en la categoría de blogs de centros educativos, como administrador del [blog de la Escola Jacint Verdaguer de la Granada](http://blocs.xtec.cat/escolajacintverdaguer/) (curso 2012–2013). [Listado oficial de finalistas](https://espiraledublogs.org/2013/?page_id=4642).
 - **2016 — Premio WebQuest:** ganador con el proyecto *La volta al món en 80 dies* (La vuelta al mundo en 80 días).
@@ -324,25 +324,6 @@ Me interesa el diseño, la evaluación y la mejora de recursos educativos, así 
 
 - **IX Jornadas de Programación y Robótica Educativas (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo y David Paredes. Escola d’Avinyonet del Penedès. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
 - **X Jornadas de Programación y Robótica Educativas (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon y David Paredes. Escola Marta Mata, el Vendrell. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
-
-## Publicaciones y recursos didácticos
-
-### Actividades publicadas en el directorio JClic (XTEC)
-
-- [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
-- [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
-
-### Recursos educativos abiertos (REA)
-
-- [¿Quién era Santa Tecla?](https://procomun.intef.es/ode/view/es_2024060412_9214427) — REA creado con eXeLearning y publicado en [Procomún (INTEF)](https://procomun.intef.es/), sobre Santa Tecla y el patrimonio cultural de Tarragona.
-
-### Artículos de Educación Física
-
-Artículos publicados en *EFDeportes.com, Revista Digital* (Buenos Aires):
-
-- [Unidad didáctica: Gobas](https://www.efdeportes.com/efd148/unidad-didactica-gobas.htm) — año 15, n.º 148, septiembre 2010.
-- [Colpbol, un nuevo deporte de equipo](https://www.efdeportes.com/efd183/colpbol-un-nuevo-deporte-de-equipo.htm) — año 18, n.º 183, agosto 2013.
-- [Batallas lúdicas en educación física](https://www.efdeportes.com/efd195/batallas-ludicas-en-educacion-fisica.htm) — año 19, n.º 195, agosto 2014.
 
 
 ## Formación académica
@@ -508,7 +489,7 @@ Educational resources and projects I share on GitHub.
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
-## Awards and educational research
+## Awards 
 
 - **2013 — 7th Espiral Edublogs Award (national level):** finalist in the school blogs category as administrator of the [Escola Jacint Verdaguer de la Granada blog](http://blocs.xtec.cat/escolajacintverdaguer/) (2012–2013 school year). [Official list of finalists](https://espiraledublogs.org/2013/?page_id=4642).
 - **2016 — WebQuest Award:** winner with the project *La volta al món en 80 dies* (Around the World in 80 Days).
@@ -522,25 +503,6 @@ I am interested in designing, evaluating and improving educational resources, as
 
 - **9th Educational Programming and Robotics Conference (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo and David Paredes. Escola d’Avinyonet del Penedès. [Conference programme](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
 - **10th Educational Programming and Robotics Conference (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon and David Paredes. Escola Marta Mata, el Vendrell. [Conference programme](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
-
-## Publications and teaching resources
-
-### Activities published in the JClic directory (XTEC)
-
-- [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
-- [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
-
-### Open educational resources (OER)
-
-- [¿Quién era Santa Tecla?](https://procomun.intef.es/ode/view/es_2024060412_9214427) — OER created with eXeLearning and published on [Procomún (INTEF)](https://procomun.intef.es/), about Santa Tecla and Tarragona’s cultural heritage.
-
-### Physical Education articles
-
-Articles published in *EFDeportes.com, Revista Digital* (Buenos Aires):
-
-- [Unidad didáctica: Gobas](https://www.efdeportes.com/efd148/unidad-didactica-gobas.htm) — year 15, no. 148, September 2010.
-- [Colpbol, un nuevo deporte de equipo](https://www.efdeportes.com/efd183/colpbol-un-nuevo-deporte-de-equipo.htm) — year 18, no. 183, August 2013.
-- [Batallas lúdicas en educación física](https://www.efdeportes.com/efd195/batallas-ludicas-en-educacion-fisica.htm) — year 19, no. 195, August 2014.
 
 
 ## Education
