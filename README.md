@@ -139,12 +139,34 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 ## Reconeixements i investigació educativa
 
+- **2013 — VII Premi Espiral Edublogs (àmbit estatal):** finalista en la categoria de blogs de centres educatius, com a administrador del [blog de l’Escola Jacint Verdaguer de la Granada](http://blocs.xtec.cat/escolajacintverdaguer/) (curs 2012–2013). [Llistat oficial de finalistes](https://espiraledublogs.org/2013/?page_id=4642).
 - **2016 — Premi WebQuest:** guanyador amb el projecte *La volta al món en 80 dies*.
 - **2021 — Premis mSchools:** finalista amb el projecte *Tarragona feudal*.
 - **2025 — Premis mSchools:** projecte *ExploraLaTorre*, finalista i reconegut amb una menció especial.
 - Treball de fi de màster (URV, 2025): investigació educativa basada en el disseny (DBR), vinculada a ExploraLaTorre, el patrimoni local, la tecnologia educativa i l'ODS 11 (ciutats i comunitats sostenibles).
 
 M'interessa el disseny, l'avaluació i la millora de recursos educatius, així com la col·laboració entre centres.
+
+## Ponències i jornades educatives
+
+- **IX Jornades de Programació i Robòtica Educatives (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo i David Paredes. Escola d’Avinyonet del Penedès. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
+- **X Jornades de Programació i Robòtica Educatives (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon i David Paredes. Escola Marta Mata, el Vendrell. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
+
+## Publicacions i recursos didàctics
+
+### Activitats publicades al directori JClic (XTEC)
+
+- [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
+- [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
+
+### Articles d’Educació Física
+
+Articles publicats a *EFDeportes.com, Revista Digital* (Buenos Aires):
+
+- [Unidad didáctica: Gobas](https://www.efdeportes.com/efd148/unidad-didactica-gobas.htm) — any 15, núm. 148, setembre 2010.
+- [Colpbol, un nuevo deporte de equipo](https://www.efdeportes.com/efd183/colpbol-un-nuevo-deporte-de-equipo.htm) — any 18, núm. 183, agost 2013.
+- [Batallas lúdicas en educación física](https://www.efdeportes.com/efd195/batallas-ludicas-en-educacion-fisica.htm) — any 19, núm. 195, agost 2014.
+
 
 ## Formació acadèmica
 
@@ -311,12 +333,34 @@ Recursos y propuestas educativas que comparto en GitHub.
 
 ## Reconocimientos e investigación educativa
 
+- **2013 — VII Premio Espiral Edublogs (ámbito estatal):** finalista en la categoría de blogs de centros educativos, como administrador del [blog de la Escola Jacint Verdaguer de la Granada](http://blocs.xtec.cat/escolajacintverdaguer/) (curso 2012–2013). [Listado oficial de finalistas](https://espiraledublogs.org/2013/?page_id=4642).
 - **2016 — Premio WebQuest:** ganador con el proyecto *La volta al món en 80 dies* (La vuelta al mundo en 80 días).
 - **2021 — Premios mSchools:** finalista con el proyecto *Tarragona feudal*.
 - **2025 — Premios mSchools:** proyecto *ExploraLaTorre*, finalista y reconocido con una mención especial.
 - Trabajo de fin de máster (URV, 2025): investigación educativa basada en el diseño (DBR), vinculada a ExploraLaTorre, el patrimonio local, la tecnología educativa y el ODS 11 (ciudades y comunidades sostenibles).
 
 Me interesa el diseño, la evaluación y la mejora de recursos educativos, así como la colaboración entre centros.
+
+## Ponencias y jornadas educativas
+
+- **IX Jornadas de Programación y Robótica Educativas (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo y David Paredes. Escola d’Avinyonet del Penedès. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
+- **X Jornadas de Programación y Robótica Educativas (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon y David Paredes. Escola Marta Mata, el Vendrell. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
+
+## Publicaciones y recursos didácticos
+
+### Actividades publicadas en el directorio JClic (XTEC)
+
+- [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
+- [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
+
+### Artículos de Educación Física
+
+Artículos publicados en *EFDeportes.com, Revista Digital* (Buenos Aires):
+
+- [Unidad didáctica: Gobas](https://www.efdeportes.com/efd148/unidad-didactica-gobas.htm) — año 15, n.º 148, septiembre 2010.
+- [Colpbol, un nuevo deporte de equipo](https://www.efdeportes.com/efd183/colpbol-un-nuevo-deporte-de-equipo.htm) — año 18, n.º 183, agosto 2013.
+- [Batallas lúdicas en educación física](https://www.efdeportes.com/efd195/batallas-ludicas-en-educacion-fisica.htm) — año 19, n.º 195, agosto 2014.
+
 
 ## Formación académica
 
@@ -483,12 +527,34 @@ Educational resources and projects I share on GitHub.
 
 ## Awards and educational research
 
+- **2013 — 7th Espiral Edublogs Award (national level):** finalist in the school blogs category as administrator of the [Escola Jacint Verdaguer de la Granada blog](http://blocs.xtec.cat/escolajacintverdaguer/) (2012–2013 school year). [Official list of finalists](https://espiraledublogs.org/2013/?page_id=4642).
 - **2016 — WebQuest Award:** winner with the project *La volta al món en 80 dies* (Around the World in 80 Days).
 - **2021 — mSchools awards:** finalist with the project *Tarragona feudal* (Medieval Tarragona).
 - **2025 — mSchools awards:** *ExploraLaTorre*, finalist and recipient of a special mention.
 - Master's dissertation (URV, 2025): design-based research (DBR) connected with ExploraLaTorre, local heritage, educational technology and SDG 11 (sustainable cities and communities).
 
 I am interested in designing, evaluating and improving educational resources, as well as collaboration between schools.
+
+## Conference presentations and educational events
+
+- **9th Educational Programming and Robotics Conference (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo and David Paredes. Escola d’Avinyonet del Penedès. [Conference programme](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
+- **10th Educational Programming and Robotics Conference (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon and David Paredes. Escola Marta Mata, el Vendrell. [Conference programme](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
+
+## Publications and teaching resources
+
+### Activities published in the JClic directory (XTEC)
+
+- [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
+- [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
+
+### Physical Education articles
+
+Articles published in *EFDeportes.com, Revista Digital* (Buenos Aires):
+
+- [Unidad didáctica: Gobas](https://www.efdeportes.com/efd148/unidad-didactica-gobas.htm) — year 15, no. 148, September 2010.
+- [Colpbol, un nuevo deporte de equipo](https://www.efdeportes.com/efd183/colpbol-un-nuevo-deporte-de-equipo.htm) — year 18, no. 183, August 2013.
+- [Batallas lúdicas en educación física](https://www.efdeportes.com/efd195/batallas-ludicas-en-educacion-fisica.htm) — year 19, no. 195, August 2014.
+
 
 ## Education
 
