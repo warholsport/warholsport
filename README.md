@@ -441,14 +441,7 @@ I contributed to the project concept and educational design, programming the Scr
 
 [Web](https://dancerevolutiontgn.cat) · [GitHub](https://github.com/antonnin/dance-revolution-tgn)
 
-### Awards and educational research
-
-- **2025 mSchools awards: ExploraLaTorre, finalist and recipient of a special mention.**
-- Master's dissertation (URV, 2025): design-based research (DBR) connected with ExploraLaTorre, local heritage, educational technology and SDG 11 (sustainable cities and communities).
-
-I am interested in designing, evaluating and improving educational resources, as well as collaboration between schools.
-
-## Educational robotics · DPC
+### Educational robotics · DPC
 
 My website of resources, learning activities and support materials for teachers and school digital coordinators. It covers unplugged computational thinking, guidance on organising robotics equipment, programming resources, teacher training and learning activities for early childhood, primary and secondary education.
 
@@ -461,6 +454,13 @@ Educational resources and projects I share on GitHub.
 - [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
+
+## Awards and educational research
+
+- **2025 mSchools awards: ExploraLaTorre, finalist and recipient of a special mention.**
+- Master's dissertation (URV, 2025): design-based research (DBR) connected with ExploraLaTorre, local heritage, educational technology and SDG 11 (sustainable cities and communities).
+
+I am interested in designing, evaluating and improving educational resources, as well as collaboration between schools.
 
 ## Education
 
