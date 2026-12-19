@@ -17,7 +17,7 @@
 
 ## Sobre mi
 
-Soc mestre d'Educació Física amb més de quinze anys d'experiència docent i més de deu anys de trajectòria vinculada a la coordinació digital. He participat en iniciatives de formació del professorat, robòtica educativa i innovació pedagògica. Soc titulat en el [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), cursat a la Universitat Rovira i Virgili (URV).
+Soc mestre d'Educació Física amb més de quinze anys d'experiència docent i més de deu anys de trajectòria vinculada a la coordinació digital. He exercit com a formador dels centres de recursos pedagògics (CRP) en tecnologia educativa, amb l'objectiu de millorar la competència digital del professorat i de l'alumnat. La meva trajectòria també inclou iniciatives de robòtica educativa i innovació pedagògica. Soc titulat en el [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), cursat a la Universitat Rovira i Virgili (URV).
 
 La meva trajectòria com a mentor digital del Departament d'Educació de la Generalitat de Catalunya va començar el gener de 2022, des de la primera incorporació del [programa de mentoria digital](https://projectes.xtec.cat/digital/suport-a-la-digitalitzacio/mentor-a-digital/), vinculat al Pla d'educació digital de Catalunya. En aquesta etapa vaig acompanyar els centres en el desenvolupament de l'estratègia digital de centre i la millora de la competència digital.
 
@@ -125,7 +125,7 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 ## Sobre mí
 
-Soy maestro de Educación Física con más de quince años de experiencia docente y más de diez años de trayectoria vinculada a la coordinación digital. He participado en iniciativas de formación del profesorado, robótica educativa e innovación pedagógica. Soy titulado en el [Máster interuniversitario en Tecnología Educativa: E-learning y Gestión del Conocimiento](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), cursado en la Universitat Rovira i Virgili (URV).
+Soy maestro de Educación Física con más de quince años de experiencia docente y más de diez años de trayectoria vinculada a la coordinación digital. He ejercido como formador de los centros de recursos pedagógicos (CRP) en tecnología educativa, con el objetivo de mejorar la competencia digital del profesorado y del alumnado. Mi trayectoria también incluye iniciativas de robótica educativa e innovación pedagógica. Soy titulado en el [Máster interuniversitario en Tecnología Educativa: E-learning y Gestión del Conocimiento](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), cursado en la Universitat Rovira i Virgili (URV).
 
 Mi trayectoria como mentor digital del Departamento de Educación de la Generalitat de Catalunya comenzó en enero de 2022, desde la primera incorporación del [programa de mentoría digital](https://projectes.xtec.cat/digital/suport-a-la-digitalitzacio/mentor-a-digital/), vinculado al Plan de Educación Digital de Cataluña. En esta etapa acompañé a los centros en el desarrollo de su estrategia digital y la mejora de la competencia digital.
 
@@ -233,7 +233,7 @@ Recursos y propuestas educativas que comparto en GitHub.
 
 ## About me
 
-I am a Physical Education teacher with over fifteen years of teaching experience and more than ten years of experience in digital coordination. I have contributed to teacher training, educational robotics and pedagogical innovation initiatives. I hold an [Interuniversity Master's Degree in Educational Technology: E-learning and Knowledge Management](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), completed at Universitat Rovira i Virgili (URV).
+I am a Physical Education teacher with over fifteen years of teaching experience and more than ten years of experience in digital coordination. I have worked as an educational technology trainer for Teacher Resource Centres (CRP), with the aim of improving the digital competence of teachers and students. My professional experience also includes educational robotics and pedagogical innovation initiatives. I hold an [Interuniversity Master's Degree in Educational Technology: E-learning and Knowledge Management](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), completed at Universitat Rovira i Virgili (URV).
 
 My work as a digital mentor for the Government of Catalonia's Department of Education began in January 2022, with the first intake of the [digital mentoring programme](https://projectes.xtec.cat/digital/suport-a-la-digitalitzacio/mentor-a-digital/) under the Digital Education Plan for Catalonia. During this period, I supported schools in developing their digital strategies and improving digital competence.
 
