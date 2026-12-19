@@ -10,6 +10,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-warholsport-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/warholsport)
 [![Instagram](https://img.shields.io/badge/Instagram-edumaker38-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edumaker38/)
+[![MakerWorld](https://img.shields.io/badge/MakerWorld-warholsport-00AE42?style=for-the-badge)](https://makerworld.com/es/@warholsport)
+[![Atomm](https://img.shields.io/badge/Atomm-dparedes-C83B80?style=for-the-badge)](https://www.atomm.com/@dparedes)
 [![Mentoria 4.0](https://img.shields.io/badge/Mentoria-4.0-176B87?style=for-the-badge)](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
 [![Linktree](https://img.shields.io/badge/Linktree-warholsport-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/warholsport)
 
@@ -116,6 +118,8 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 [![GitHub](https://img.shields.io/badge/GitHub-warholsport-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/warholsport)
 [![Instagram](https://img.shields.io/badge/Instagram-edumaker38-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edumaker38/)
+[![MakerWorld](https://img.shields.io/badge/MakerWorld-warholsport-00AE42?style=for-the-badge)](https://makerworld.com/es/@warholsport)
+[![Atomm](https://img.shields.io/badge/Atomm-dparedes-C83B80?style=for-the-badge)](https://www.atomm.com/@dparedes)
 [![Mentoria 4.0](https://img.shields.io/badge/Mentoria-4.0-176B87?style=for-the-badge)](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
 [![Linktree](https://img.shields.io/badge/Linktree-warholsport-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/warholsport)
 
@@ -222,6 +226,8 @@ Recursos y propuestas educativas que comparto en GitHub.
 
 [![GitHub](https://img.shields.io/badge/GitHub-warholsport-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/warholsport)
 [![Instagram](https://img.shields.io/badge/Instagram-edumaker38-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edumaker38/)
+[![MakerWorld](https://img.shields.io/badge/MakerWorld-warholsport-00AE42?style=for-the-badge)](https://makerworld.com/es/@warholsport)
+[![Atomm](https://img.shields.io/badge/Atomm-dparedes-C83B80?style=for-the-badge)](https://www.atomm.com/@dparedes)
 [![Mentoria 4.0](https://img.shields.io/badge/Mentoria-4.0-176B87?style=for-the-badge)](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
 [![Linktree](https://img.shields.io/badge/Linktree-warholsport-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/warholsport)
 
