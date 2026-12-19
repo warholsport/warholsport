@@ -11,10 +11,13 @@
 [![GitHub](https://img.shields.io/badge/GitHub-warholsport-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/warholsport)
 [![Instagram](https://img.shields.io/badge/Instagram-edumaker38-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edumaker38/)
 [![Mentoria 4.0](https://img.shields.io/badge/Mentoria-4.0-176B87?style=for-the-badge)](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
+[![Linktree](https://img.shields.io/badge/Linktree-warholsport-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/warholsport)
 
 ## Sobre mi
 
-Soc mestre d'Educació Física amb més de quinze anys d'experiència docent i més de deu anys de trajectòria vinculada a la coordinació digital. He participat en iniciatives de formació del professorat, robòtica educativa i innovació pedagògica.
+Soc mestre d'Educació Física amb més de quinze anys d'experiència docent i més de deu anys de trajectòria vinculada a la coordinació digital. He participat en iniciatives de formació del professorat, robòtica educativa i innovació pedagògica. Soc titulat en el [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), cursat a la Universitat Rovira i Virgili (URV).
+
+La meva trajectòria com a mentor digital del Departament d'Educació de la Generalitat de Catalunya va començar el gener de 2022, des de la primera incorporació del [programa de mentoria digital](https://projectes.xtec.cat/digital/suport-a-la-digitalitzacio/mentor-a-digital/), vinculat al Pla d'educació digital de Catalunya. En aquesta etapa vaig acompanyar els centres en el desenvolupament de l'estratègia digital de centre i la millora de la competència digital.
 
 Actualment treballo com a assessor tècnic docent i mentor digital 4.0 al CRP del Tarragonès, en el marc del programa **Código Escuela 4.0**. Acompanyo els centres educatius en la incorporació del pensament computacional, la programació, la robòtica i la fabricació digital, mitjançant l'assessorament, la formació, la codocència i la creació de recursos didàctics.
 
@@ -71,15 +74,17 @@ Projecte educatiu intercentres de Torredembarra que connecta el patrimoni local,
 
 ### Dance Revolution EF
 
-Projecte col·laboratiu que trasllada el moviment, l'expressió corporal i la programació a les sessions d'Educació Física mitjançant Scratch i Makey Makey. Hi contribueixo des de la perspectiva didàctica i de la mentoria digital, en col·laboració amb Anton Nin.
+Projecte col·laboratiu que integra el moviment, l'expressió corporal i la programació a les sessions d'Educació Física mitjançant Scratch i Makey Makey. La iniciativa de digitalitzar i adaptar aquesta experiència a l'aula va sorgir principalment de mi, a partir de la proposta original de Vicenç Rodríguez Jiménez-Bravo.
+
+He participat en la concepció i el disseny didàctic del projecte, en la programació del joc amb Scratch i en la preparació dels materials educatius, així com en el suport al desenvolupament del web. El projecte s'ha desenvolupat en col·laboració amb [Anton Nin](https://github.com/antonnin), que ha assumit el desenvolupament tècnic principal del web.
 
 [Web](https://dancerevolutiontgn.cat) · [GitHub](https://github.com/antonnin/dance-revolution-tgn)
 
-### Descoberta de Tarragona
+### Robòtica educativa · DPC
 
-Proposta de recursos educatius oberts per descobrir Tarragona a través de la robòtica educativa. Treball col·laboratiu de disseny de mapes, reptes i materials manipulatius, amb aplicacions de la impressió 3D i el tall làser.
+Web personal de recursos, propostes i materials de suport al professorat i a les coordinacions digitals dels centres educatius. Inclou pensament computacional desendollat, orientacions per organitzar les dotacions de robòtica, recursos de programació, formació i propostes didàctiques per a infantil, primària i secundària.
 
-[CRP Tarragonès · Mentoria 4.0](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
+[Visita el web de robòtica educativa](https://sites.google.com/xtec.cat/robticaeducativadavidparedes/inici)
 
 ## Altres repositoris
 
@@ -91,7 +96,7 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 ## Formació acadèmica
 
-- Màster universitari — Universitat Rovira i Virgili (URV).
+- [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Mestre, especialista en Educació Física.
 - Tècnic superior en Animació d'Activitats Físiques i Esportives (TAFAD).
 
@@ -112,10 +117,13 @@ Recursos i propostes educatives que comparteixo a GitHub.
 [![GitHub](https://img.shields.io/badge/GitHub-warholsport-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/warholsport)
 [![Instagram](https://img.shields.io/badge/Instagram-edumaker38-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edumaker38/)
 [![Mentoria 4.0](https://img.shields.io/badge/Mentoria-4.0-176B87?style=for-the-badge)](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
+[![Linktree](https://img.shields.io/badge/Linktree-warholsport-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/warholsport)
 
 ## Sobre mí
 
-Soy maestro de Educación Física con más de quince años de experiencia docente y más de diez años de trayectoria vinculada a la coordinación digital. He participado en iniciativas de formación del profesorado, robótica educativa e innovación pedagógica.
+Soy maestro de Educación Física con más de quince años de experiencia docente y más de diez años de trayectoria vinculada a la coordinación digital. He participado en iniciativas de formación del profesorado, robótica educativa e innovación pedagógica. Soy titulado en el [Máster interuniversitario en Tecnología Educativa: E-learning y Gestión del Conocimiento](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), cursado en la Universitat Rovira i Virgili (URV).
+
+Mi trayectoria como mentor digital del Departamento de Educación de la Generalitat de Catalunya comenzó en enero de 2022, desde la primera incorporación del [programa de mentoría digital](https://projectes.xtec.cat/digital/suport-a-la-digitalitzacio/mentor-a-digital/), vinculado al Plan de Educación Digital de Cataluña. En esta etapa acompañé a los centros en el desarrollo de su estrategia digital y la mejora de la competencia digital.
 
 Actualmente trabajo como asesor técnico docente y mentor digital 4.0 en el CRP del Tarragonès, en el marco del programa **Código Escuela 4.0**. Acompaño a los centros educativos en la incorporación del pensamiento computacional, la programación, la robótica y la fabricación digital mediante el asesoramiento, la formación, la codocencia y la creación de recursos didácticos.
 
@@ -172,15 +180,17 @@ Proyecto educativo intercentros de Torredembarra que conecta el patrimonio local
 
 ### Dance Revolution EF
 
-Proyecto colaborativo que lleva el movimiento, la expresión corporal y la programación a las sesiones de Educación Física mediante Scratch y Makey Makey. Contribuyo desde la perspectiva didáctica y de la mentoría digital, en colaboración con Anton Nin.
+Proyecto colaborativo que integra el movimiento, la expresión corporal y la programación en las sesiones de Educación Física mediante Scratch y Makey Makey. La iniciativa de digitalizar y adaptar esta experiencia al aula surgió principalmente de mí, a partir de la propuesta original de Vicenç Rodríguez Jiménez-Bravo.
+
+He participado en la concepción y el diseño didáctico del proyecto, en la programación del juego con Scratch y en la preparación de los materiales educativos, así como en el apoyo al desarrollo de la web. El proyecto se ha desarrollado en colaboración con [Anton Nin](https://github.com/antonnin), que ha asumido el desarrollo técnico principal de la web.
 
 [Web](https://dancerevolutiontgn.cat) · [GitHub](https://github.com/antonnin/dance-revolution-tgn)
 
-### Descoberta de Tarragona
+### Robótica educativa · DPC
 
-Propuesta de recursos educativos abiertos para descubrir Tarragona mediante la robótica educativa. Trabajo colaborativo de diseño de mapas, retos y materiales manipulativos, con aplicaciones de la impresión 3D y el corte láser.
+Web personal de recursos, propuestas y materiales de apoyo al profesorado y a las coordinaciones digitales de los centros educativos. Incluye pensamiento computacional desenchufado, orientaciones para organizar las dotaciones de robótica, recursos de programación, formación y propuestas didácticas para infantil, primaria y secundaria.
 
-[CRP Tarragonès · Mentoria 4.0](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
+[Visita la web de robótica educativa](https://sites.google.com/xtec.cat/robticaeducativadavidparedes/inici)
 
 ## Otros repositorios
 
@@ -192,7 +202,7 @@ Recursos y propuestas educativas que comparto en GitHub.
 
 ## Formación académica
 
-- Máster universitario — Universitat Rovira i Virgili (URV).
+- [Máster interuniversitario en Tecnología Educativa: E-learning y Gestión del Conocimiento](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Maestro, especialista en Educación Física.
 - Técnico superior en Animación de Actividades Físicas y Deportivas (TAFAD).
 
@@ -213,10 +223,13 @@ Recursos y propuestas educativas que comparto en GitHub.
 [![GitHub](https://img.shields.io/badge/GitHub-warholsport-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/warholsport)
 [![Instagram](https://img.shields.io/badge/Instagram-edumaker38-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edumaker38/)
 [![Mentoria 4.0](https://img.shields.io/badge/Mentoria-4.0-176B87?style=for-the-badge)](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
+[![Linktree](https://img.shields.io/badge/Linktree-warholsport-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/warholsport)
 
 ## About me
 
-I am a Physical Education teacher with over fifteen years of teaching experience and more than ten years of experience in digital coordination. I have contributed to teacher training, educational robotics and pedagogical innovation initiatives.
+I am a Physical Education teacher with over fifteen years of teaching experience and more than ten years of experience in digital coordination. I have contributed to teacher training, educational robotics and pedagogical innovation initiatives. I hold an [Interuniversity Master's Degree in Educational Technology: E-learning and Knowledge Management](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/), completed at Universitat Rovira i Virgili (URV).
+
+My work as a digital mentor for the Government of Catalonia's Department of Education began in January 2022, with the first intake of the [digital mentoring programme](https://projectes.xtec.cat/digital/suport-a-la-digitalitzacio/mentor-a-digital/) under the Digital Education Plan for Catalonia. During this period, I supported schools in developing their digital strategies and improving digital competence.
 
 I currently work as an educational technology advisor and digital mentor 4.0 at the Tarragonès Teacher Resource Centre (CRP), within the **Código Escuela 4.0** programme. I support schools in integrating computational thinking, programming, robotics and digital fabrication through advisory work, professional development, co-teaching and the creation of teaching resources.
 
@@ -273,15 +286,17 @@ A collaborative educational project in Torredembarra connecting local heritage, 
 
 ### Dance Revolution EF
 
-A collaborative project bringing movement, body expression and programming into Physical Education lessons through Scratch and Makey Makey. I contribute from an educational and digital mentoring perspective, in collaboration with Anton Nin.
+A collaborative project integrating movement, expressive movement and programming into Physical Education lessons through Scratch and Makey Makey. I was the main initiator of the idea to digitise and adapt this experience for classroom use, building on the original proposal by Vicenç Rodríguez Jiménez-Bravo.
+
+I contributed to the project concept and educational design, programming the Scratch game, preparing teaching materials and supporting website development. The project was developed in collaboration with [Anton Nin](https://github.com/antonnin), who led the technical development of the website.
 
 [Web](https://dancerevolutiontgn.cat) · [GitHub](https://github.com/antonnin/dance-revolution-tgn)
 
-### Descoberta de Tarragona
+### Educational robotics · DPC
 
-An open educational resources initiative for discovering Tarragona through educational robotics. Collaborative design of maps, challenges and hands-on materials, using 3D printing and laser cutting.
+My website of resources, learning activities and support materials for teachers and school digital coordinators. It covers unplugged computational thinking, guidance on organising robotics equipment, programming resources, teacher training and learning activities for early childhood, primary and secondary education.
 
-[CRP Tarragonès · Mentoria 4.0](https://xtec.gencat.cat/ca/centres/mentors-4-0.html/)
+[Visit the educational robotics website](https://sites.google.com/xtec.cat/robticaeducativadavidparedes/inici)
 
 ## Other repositories
 
@@ -293,7 +308,7 @@ Educational resources and projects I share on GitHub.
 
 ## Education
 
-- University master's degree — Universitat Rovira i Virgili (URV).
+- [Interuniversity Master's Degree in Educational Technology: E-learning and Knowledge Management](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Teaching qualification specialising in Physical Education.
 - Advanced vocational qualification in Physical and Sports Activities (TAFAD).
 
