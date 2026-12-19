@@ -147,31 +147,6 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 M'interessa el disseny, l'avaluació i la millora de recursos educatius, així com la col·laboració entre centres.
 
-## Ponències i jornades educatives
-
-- **IX Jornades de Programació i Robòtica Educatives (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo i David Paredes. Escola d’Avinyonet del Penedès. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
-- **X Jornades de Programació i Robòtica Educatives (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon i David Paredes. Escola Marta Mata, el Vendrell. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
-
-## Publicacions i recursos didàctics
-
-### Activitats publicades al directori JClic (XTEC)
-
-- [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
-- [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
-
-### Recursos educatius oberts (REO)
-
-- [¿Quién era Santa Tecla?](https://procomun.intef.es/ode/view/es_2024060412_9214427) — REO creat amb eXeLearning i publicat a [Procomún (INTEF)](https://procomun.intef.es/), sobre Santa Tecla i el patrimoni cultural de Tarragona.
-
-### Articles d’Educació Física
-
-Articles publicats a *EFDeportes.com, Revista Digital* (Buenos Aires):
-
-- [Unidad didáctica: Gobas](https://www.efdeportes.com/efd148/unidad-didactica-gobas.htm) — any 15, núm. 148, setembre 2010.
-- [Colpbol, un nuevo deporte de equipo](https://www.efdeportes.com/efd183/colpbol-un-nuevo-deporte-de-equipo.htm) — any 18, núm. 183, agost 2013.
-- [Batallas lúdicas en educación física](https://www.efdeportes.com/efd195/batallas-ludicas-en-educacion-fisica.htm) — any 19, núm. 195, agost 2014.
-
-
 ## Formació acadèmica
 
 - [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
