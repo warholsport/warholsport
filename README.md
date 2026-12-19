@@ -159,6 +159,10 @@ M'interessa el disseny, l'avaluació i la millora de recursos educatius, així c
 - [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
 - [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
 
+### Recursos educatius oberts (REO)
+
+- [¿Quién era Santa Tecla?](https://procomun.intef.es/ode/view/es_2024060412_9214427) — REO creat amb eXeLearning i publicat a [Procomún (INTEF)](https://procomun.intef.es/), sobre Santa Tecla i el patrimoni cultural de Tarragona.
+
 ### Articles d’Educació Física
 
 Articles publicats a *EFDeportes.com, Revista Digital* (Buenos Aires):
@@ -353,6 +357,10 @@ Me interesa el diseño, la evaluación y la mejora de recursos educativos, así 
 - [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
 - [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
 
+### Recursos educativos abiertos (REA)
+
+- [¿Quién era Santa Tecla?](https://procomun.intef.es/ode/view/es_2024060412_9214427) — REA creado con eXeLearning y publicado en [Procomún (INTEF)](https://procomun.intef.es/), sobre Santa Tecla y el patrimonio cultural de Tarragona.
+
 ### Artículos de Educación Física
 
 Artículos publicados en *EFDeportes.com, Revista Digital* (Buenos Aires):
@@ -546,6 +554,10 @@ I am interested in designing, evaluating and improving educational resources, as
 
 - [Corfbol/Korfball](http://clic.xtec.cat/db/act_ca.jsp?id=3947) — 17/04/2016.
 - [Les llegendes d’Avinyonet](http://clic.xtec.cat/db/act_ca.jsp?id=3961) — 30/06/2016.
+
+### Open educational resources (OER)
+
+- [¿Quién era Santa Tecla?](https://procomun.intef.es/ode/view/es_2024060412_9214427) — OER created with eXeLearning and published on [Procomún (INTEF)](https://procomun.intef.es/), about Santa Tecla and Tarragona’s cultural heritage.
 
 ### Physical Education articles
 
