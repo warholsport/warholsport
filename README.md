@@ -129,26 +129,13 @@ Web personal de recursos, propostes i materials de suport al professorat i a les
 
 [Visita el web de robòtica educativa](https://sites.google.com/xtec.cat/robticaeducativadavidparedes/inici)
 
-### El gran repte de l’ortografia
-
-**IA generativa aplicada a l’educació · Llengua catalana · Cicle mitjà i superior de primària**
-
-En el marc de la meva tasca com a mentor digital, he explorat com Gemini pot ajudar a transformar una necessitat didàctica concreta en una aplicació web educativa. El joc facilita la pràctica de l’ortografia catalana a partir de vocabulari associat al treball ortogràfic de Daniel Gabarró. És un recurs complementari que afavoreix el reconeixement i el record de la forma escrita correcta de les paraules, sense pretendre reproduir íntegrament el seu mètode.
-
-La dinàmica s’inspira en el concurs «50×15: ¿Quieres ser millonario?», amb un disseny propi, deu nivells, quatre opcions per pregunta i puntuació progressiva fins als 50.000 punts. Quan l’alumnat s’equivoca, desapareixen les alternatives i es mostra la paraula correcta perquè la pugui observar sense límit de temps. La partida es pot reiniciar amb la mateixa seqüència de paraules i les opcions es barregen en cada intent.
-
-**La meva aportació:** conceptualització pedagògica, definició dels requisits del joc, elaboració de la indicació per a Gemini i publicació del recurs a GitHub Pages. L’experiència mostra com una indicació estructurada, amb context, objectius, regles, criteris d’accessibilitat i privacitat, pot orientar la generació d’un recurs adaptable pel professorat.
-
-**Tecnologies:** Gemini, HTML, CSS, JavaScript i GitHub Pages. L’aplicació funciona en un únic fitxer HTML, sense dependències externes ni formularis de registre. Abans d’aplicar-la a l’aula, cal validar les preguntes i comprovar-ne el funcionament i l’accessibilitat.
-
-[Prova el joc](https://warholsport.github.io/el-gran-repte-ortografia/) · [Repositori i procés de creació](https://github.com/warholsport/el-gran-repte-ortografia) · [Fitxer HTML a Google Drive](https://drive.google.com/file/d/1yeFInQZhH9o59Wfe726jC3U2vrQdbbr5/view?usp=sharing)
-
 ## Altres repositoris
 
 Recursos i propostes educatives que comparteixo a GitHub.
 
 - [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
+- [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
 ## Reconeixements i investigació educativa
 
@@ -314,26 +301,13 @@ Web personal de recursos, propuestas y materiales de apoyo al profesorado y a la
 
 [Visita la web de robótica educativa](https://sites.google.com/xtec.cat/robticaeducativadavidparedes/inici)
 
-### El gran repte de l’ortografia
-
-**IA generativa aplicada a la educación · Lengua catalana · Ciclos medio y superior de primaria**
-
-En el marco de mi labor como mentor digital, he explorado cómo Gemini puede ayudar a transformar una necesidad didáctica concreta en una aplicación web educativa. El juego facilita la práctica de la ortografía catalana a partir de vocabulario asociado al trabajo ortográfico de Daniel Gabarró. Es un recurso complementario que favorece el reconocimiento y el recuerdo de la forma escrita correcta de las palabras, sin pretender reproducir íntegramente su método.
-
-La dinámica se inspira en el concurso «50×15: ¿Quieres ser millonario?», con diseño propio, diez niveles, cuatro opciones por pregunta y puntuación progresiva hasta 50.000 puntos. Cuando el alumnado se equivoca, desaparecen las alternativas y se muestra la palabra correcta para que pueda observarla sin límite de tiempo. Se puede reiniciar la partida con la misma secuencia de palabras y las opciones se mezclan en cada intento.
-
-**Mi aportación:** conceptualización pedagógica, definición de los requisitos del juego, elaboración de la indicación para Gemini y publicación del recurso en GitHub Pages. La experiencia muestra cómo una indicación estructurada, con contexto, objetivos, reglas, criterios de accesibilidad y privacidad, puede orientar la generación de un recurso adaptable por el profesorado.
-
-**Tecnologías:** Gemini, HTML, CSS, JavaScript y GitHub Pages. La aplicación funciona en un único archivo HTML, sin dependencias externas ni formularios de registro. Antes de utilizarla en el aula, es necesario validar las preguntas y comprobar su funcionamiento y accesibilidad.
-
-[Prueba el juego en catalán](https://warholsport.github.io/el-gran-repte-ortografia/) · [Repositorio y proceso de creación](https://github.com/warholsport/el-gran-repte-ortografia) · [Archivo HTML en Google Drive](https://drive.google.com/file/d/1yeFInQZhH9o59Wfe726jC3U2vrQdbbr5/view?usp=sharing)
-
 ## Otros repositorios
 
 Recursos y propuestas educativas que comparto en GitHub.
 
 - [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
+- [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
 ## Reconocimientos e investigación educativa
 
@@ -499,26 +473,13 @@ My website of resources, learning activities and support materials for teachers 
 
 [Visit the educational robotics website](https://sites.google.com/xtec.cat/robticaeducativadavidparedes/inici)
 
-### El gran repte de l’ortografia — The spelling challenge
-
-**Generative AI in education · Catalan language · Middle and upper primary education**
-
-As part of my work as a digital mentor, I explored how Gemini can help turn a specific teaching need into an educational web application. The game supports Catalan spelling practice using vocabulary associated with Daniel Gabarró’s spelling work. It is a supplementary resource intended to help learners recognise and recall correctly spelled words, rather than a complete reproduction of his method.
-
-The game is inspired by the quiz show «50×15: ¿Quieres ser millonario?», with an original design, ten levels, four options per question and progressive scoring up to 50,000 points. When a learner makes a mistake, the alternatives disappear and the correct spelling is displayed for untimed observation. Learners can restart with the same word sequence and shuffled answer options.
-
-**My contribution:** educational concept, game requirements, prompt design for Gemini and publication on GitHub Pages. The experience demonstrates how a structured prompt covering context, learning goals, rules, accessibility and privacy can guide the creation of a resource that teachers can adapt.
-
-**Technologies:** Gemini, HTML, CSS, JavaScript and GitHub Pages. The application runs in a single HTML file without external dependencies or registration forms. Questions, functionality and accessibility should be checked before classroom use.
-
-[Play the game in Catalan](https://warholsport.github.io/el-gran-repte-ortografia/) · [Repository and development process](https://github.com/warholsport/el-gran-repte-ortografia) · [HTML file on Google Drive](https://drive.google.com/file/d/1yeFInQZhH9o59Wfe726jC3U2vrQdbbr5/view?usp=sharing)
-
 ## Other repositories
 
 Educational resources and projects I share on GitHub.
 
 - [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
+- [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
 ## Awards and educational research
 
