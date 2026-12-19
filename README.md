@@ -139,7 +139,9 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 ## Reconeixements i investigació educativa
 
-- **Premis mSchools 2025: projecte ExploraLaTorre, finalista i reconegut amb una menció especial.**
+- **2016 — Premi WebQuest:** guanyador amb el projecte *La volta al món en 80 dies*.
+- **2021 — Premis mSchools:** finalista amb el projecte *Tarragona feudal*.
+- **2025 — Premis mSchools:** projecte *ExploraLaTorre*, finalista i reconegut amb una menció especial.
 - Treball de fi de màster (URV, 2025): investigació educativa basada en el disseny (DBR), vinculada a ExploraLaTorre, el patrimoni local, la tecnologia educativa i l'ODS 11 (ciutats i comunitats sostenibles).
 
 M'interessa el disseny, l'avaluació i la millora de recursos educatius, així com la col·laboració entre centres.
@@ -149,6 +151,17 @@ M'interessa el disseny, l'avaluació i la millora de recursos educatius, així c
 - [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Mestre, especialista en Educació Física.
 - Tècnic superior en Animació d'Activitats Físiques i Esportives (TAFAD).
+
+## Formació i interessos esportius
+
+La meva vinculació amb l'activitat física i l'esport va més enllà de la docència. Disposo de formació en diferents disciplines esportives:
+
+- Socorrista aquàtic.
+- Monitor de natació.
+- Formació d'entrenador de futbol de nivell 1 (UEFA B).
+- Monitor de vela i windsurf.
+
+També soc aficionat als malabars i a la pràctica de diversos esports.
 
 ## Mirada pedagògica
 
@@ -298,7 +311,9 @@ Recursos y propuestas educativas que comparto en GitHub.
 
 ## Reconocimientos e investigación educativa
 
-- **Premios mSchools 2025: proyecto ExploraLaTorre, finalista y reconocido con una mención especial.**
+- **2016 — Premio WebQuest:** ganador con el proyecto *La volta al món en 80 dies* (La vuelta al mundo en 80 días).
+- **2021 — Premios mSchools:** finalista con el proyecto *Tarragona feudal*.
+- **2025 — Premios mSchools:** proyecto *ExploraLaTorre*, finalista y reconocido con una mención especial.
 - Trabajo de fin de máster (URV, 2025): investigación educativa basada en el diseño (DBR), vinculada a ExploraLaTorre, el patrimonio local, la tecnología educativa y el ODS 11 (ciudades y comunidades sostenibles).
 
 Me interesa el diseño, la evaluación y la mejora de recursos educativos, así como la colaboración entre centros.
@@ -308,6 +323,17 @@ Me interesa el diseño, la evaluación y la mejora de recursos educativos, así 
 - [Máster interuniversitario en Tecnología Educativa: E-learning y Gestión del Conocimiento](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Maestro, especialista en Educación Física.
 - Técnico superior en Animación de Actividades Físicas y Deportivas (TAFAD).
+
+## Formación e intereses deportivos
+
+Mi vinculación con la actividad física y el deporte va más allá de la docencia. Cuento con formación en diferentes disciplinas deportivas:
+
+- Socorrista acuático.
+- Monitor de natación.
+- Formación de entrenador de fútbol de nivel 1 (UEFA B).
+- Monitor de vela y windsurf.
+
+También soy aficionado a los malabares y a la práctica de diversos deportes.
 
 ## Mirada pedagógica
 
@@ -457,7 +483,9 @@ Educational resources and projects I share on GitHub.
 
 ## Awards and educational research
 
-- **2025 mSchools awards: ExploraLaTorre, finalist and recipient of a special mention.**
+- **2016 — WebQuest Award:** winner with the project *La volta al món en 80 dies* (Around the World in 80 Days).
+- **2021 — mSchools awards:** finalist with the project *Tarragona feudal* (Medieval Tarragona).
+- **2025 — mSchools awards:** *ExploraLaTorre*, finalist and recipient of a special mention.
 - Master's dissertation (URV, 2025): design-based research (DBR) connected with ExploraLaTorre, local heritage, educational technology and SDG 11 (sustainable cities and communities).
 
 I am interested in designing, evaluating and improving educational resources, as well as collaboration between schools.
@@ -467,6 +495,17 @@ I am interested in designing, evaluating and improving educational resources, as
 - [Interuniversity Master's Degree in Educational Technology: E-learning and Knowledge Management](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
 - Teaching qualification specialising in Physical Education.
 - Advanced vocational qualification in Physical and Sports Activities (TAFAD).
+
+## Sports training and interests
+
+My involvement in physical activity and sport extends beyond teaching. I have training in several sporting disciplines:
+
+- Aquatic lifeguarding.
+- Swimming instruction.
+- Level 1 football coach training (UEFA B).
+- Sailing and windsurfing instruction.
+
+I also enjoy juggling and taking part in a variety of sports.
 
 ## Educational philosophy
 
