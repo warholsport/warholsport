@@ -137,7 +137,7 @@ Recursos i propostes educatives que comparteixo a GitHub.
 - [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
-## Reconeixements i investigació educativa
+## Reconeixements
 
 - **2013 — VII Premi Espiral Edublogs (àmbit estatal):** finalista en la categoria de blogs de centres educatius, com a administrador del [blog de l’Escola Jacint Verdaguer de la Granada](http://blocs.xtec.cat/escolajacintverdaguer/) (curs 2012–2013). [Llistat oficial de finalistes](https://espiraledublogs.org/2013/?page_id=4642).
 - **2016 — Premi WebQuest:** guanyador amb el projecte *La volta al món en 80 dies*.
