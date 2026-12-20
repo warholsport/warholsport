@@ -133,8 +133,6 @@ Web personal de recursos, propostes i materials de suport al professorat i a les
 
 Recursos i propostes educatives que comparteixo a GitHub.
 
-- [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
-- [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
 ## Reconeixements
@@ -312,8 +310,6 @@ Web personal de recursos, propuestas y materiales de apoyo al profesorado y a la
 
 Recursos y propuestas educativas que comparto en GitHub.
 
-- [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
-- [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
 ## Reconocimientos 
@@ -491,8 +487,6 @@ My website of resources, learning activities and support materials for teachers 
 
 Educational resources and projects I share on GitHub.
 
-- [Recursos de mentoria](https://github.com/warholsport/Recursos-mentoria)
-- [Equips cooperatius](https://github.com/warholsport/equips_cooperatius)
 - [El gran repte d'ortografia](https://github.com/warholsport/el-gran-repte-ortografia)
 
 ## Awards 
