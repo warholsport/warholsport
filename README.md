@@ -147,6 +147,12 @@ Recursos i propostes educatives que comparteixo a GitHub.
 
 M'interessa el disseny, l'avaluació i la millora de recursos educatius, així com la col·laboració entre centres.
 
+## Ponències i jornades educatives
+
+- **IX Jornades de Programació i Robòtica Educatives (#JPRE17) — 20/05/2017.** [Introduïm, treballem i consolidem continguts amb les Bee-bot](http://blocs.xtec.cat/jornadaprograma/jornades/j2017/introduim-treballem-i-consolidem-continguts-amb-les-bee-bot/). Eugènia Bravo i David Paredes. Escola d’Avinyonet del Penedès. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2017/).
+- **X Jornades de Programació i Robòtica Educatives (#JPRE18) — 26/05/2018.** [Introducció del robot Dash a l’escola](http://blocs.xtec.cat/jornadaprograma/jornades/j2018/introduccio-del-robot-dash-a-lescola/). Judit Parramon i David Paredes. Escola Marta Mata, el Vendrell. [Programa de la jornada](https://blocs.xtec.cat/jornadaprograma/jornades/j2018/).
+
+
 ## Formació acadèmica
 
 - [Màster interuniversitari en Tecnologia Educativa: E-learning i Gestió del Coneixement](https://www.urv.cat/ca/estudis/masters/oferta/tecnologia-educativa/) — Universitat Rovira i Virgili (URV).
